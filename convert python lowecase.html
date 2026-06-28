@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lowercase</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Convert to Lowercase</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="convertLower()">Convert</button>
+
+<p id="demo"></p>
+
+<script>
+function convertLower(){
+
+    let str = document.getElementById("text").value;
+
+    document.getElementById("demo").innerHTML =
+    "Lowercase : " + str.toLowerCase();
+
+}
+</script>
+
+</body>
+</html>

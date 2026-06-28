@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Swap Case</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Swap Case</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="swapCase()">Convert</button>
+
+<p id="demo"></p>
+
+<script>
+function swapCase(){
+
+    let str = document.getElementById("text").value;
+
+    let result = "";
+
+    for(let i=0; i<str.length; i++){
+
+        if(str[i] == str[i].toUpperCase()){
+            result += str[i].toLowerCase();
+        }
+        else{
+            result += str[i].toUpperCase();
+        }
+    }
+
+    document.getElementById("demo").innerHTML =
+    "Swap Case : " + result;
+
+}
+</script>
+
+</body>
+</html>

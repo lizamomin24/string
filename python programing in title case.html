@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Proper Title Case</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Proper Title Case</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="properTitle()">Convert</button>
+
+<p id="demo"></p>
+
+<script>
+function properTitle(){
+
+    let str = document.getElementById("text").value.toLowerCase();
+
+    let words = str.split(" ");
+
+    for(let i=0; i<words.length; i++){
+
+        words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1);
+
+    }
+
+    document.getElementById("demo").innerHTML =
+    "Proper Title Case : " + words.join(" ");
+
+}
+</script>
+
+</body>
+</html>

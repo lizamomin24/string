@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Extra Spaces</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Remove Extra Spaces</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="cleanText()">Clean</button>
+
+<p id="demo"></p>
+
+<script>
+function cleanText(){
+
+    let str = document.getElementById("text").value;
+
+    let result = str.split(" ").filter(word => word !== "").join(" ");
+
+    document.getElementById("demo").innerHTML =
+    "Result : " + result;
+
+}
+</script>
+
+</body>
+</html>

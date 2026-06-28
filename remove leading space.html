@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trim Spaces</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Remove Extra Spaces</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="trimText()">Trim</button>
+
+<p id="demo"></p>
+
+<script>
+function trimText(){
+
+    let str = document.getElementById("text").value;
+
+    document.getElementById("demo").innerHTML =
+    "Result : " + str.trim();
+
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Replace String</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Replace Python with Java</h2>
+
+Enter Text:
+<input type="text" id="text" value="I love Python">
+
+<button onclick="replaceText()">Replace</button>
+
+<p id="demo"></p>
+
+<script>
+function replaceText(){
+
+    let str = document.getElementById("text").value;
+
+    let result = str.replace("Python","Java");
+
+    document.getElementById("demo").innerHTML =
+    "Result : " + result;
+
+}
+</script>
+
+</body>
+</html>

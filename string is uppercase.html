@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Uppercase Check</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Check Uppercase</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="checkUpper()">Check</button>
+
+<p id="demo"></p>
+
+<script>
+function checkUpper(){
+
+    let str = document.getElementById("text").value;
+
+    let result = str === str.toUpperCase();
+
+    document.getElementById("demo").innerHTML =
+    result ? "All uppercase ✔" : "Not uppercase ✖";
+
+}
+</script>
+
+</body>
+</html>

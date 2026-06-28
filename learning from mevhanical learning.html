@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Extract String</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Extract Learning</h2>
+
+Enter String:
+<input type="text" id="text" placeholder="MachineLearning">
+
+<button onclick="extractText()">Extract</button>
+
+<p id="demo"></p>
+
+<script>
+function extractText(){
+
+    let str=document.getElementById("text").value;
+
+    document.getElementById("demo").innerHTML=
+    "Extracted String : " + str.slice(7);
+
+}
+</script>
+
+</body>
+</html>

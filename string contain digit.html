@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Only Digits</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Check Only Digits</h2>
+
+Enter Number:
+<input type="text" id="text">
+
+<button onclick="checkDigits()">Check</button>
+
+<p id="demo"></p>
+
+<script>
+function checkDigits(){
+
+    let str = document.getElementById("text").value;
+
+    let result = /^[0-9]+$/.test(str);
+
+    document.getElementById("demo").innerHTML =
+    result ? "Only digits ✔" : "Not only digits ✖";
+
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String Length</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Find String Length</h2>
+
+Enter String:
+<input type="text" id="text">
+
+<button onclick="findLength()">Find Length</button>
+
+<p id="demo"></p>
+
+<script>
+function findLength(){
+
+    let str=document.getElementById("text").value;
+
+    document.getElementById("demo").innerHTML=
+    "Length = "+str.length;
+
+}
+</script>
+
+</body>
+</html>

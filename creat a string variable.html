@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>String Variable</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Create a String Variable</h2>
+
+Enter Name:
+<input type="text" id="name">
+<button onclick="showName()">Print</button>
+
+<p id="demo"></p>
+
+<script>
+function showName(){
+
+    let name=document.getElementById("name").value;
+
+    document.getElementById("demo").innerHTML=name;
+
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Index 3 to End</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Characters from Index 3</h2>
+
+Enter String:
+<input type="text" id="text">
+
+<button onclick="showText()">Show</button>
+
+<p id="demo"></p>
+
+<script>
+function showText(){
+
+    let str=document.getElementById("text").value;
+
+    document.getElementById("demo").innerHTML=
+    "Result : " + str.slice(3);
+
+}
+</script>
+
+</body>
+</html>

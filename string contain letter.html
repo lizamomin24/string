@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Only Letters</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Check Only Letters</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="checkLetters()">Check</button>
+
+<p id="demo"></p>
+
+<script>
+function checkLetters(){
+
+    let str = document.getElementById("text").value;
+
+    let result = /^[A-Za-z]+$/.test(str);
+
+    document.getElementById("demo").innerHTML =
+    result ? "Only letters ✔" : "Not only letters ✖";
+
+}
+</script>
+
+</body>
+</html>

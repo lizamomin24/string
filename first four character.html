@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>First 4 Characters</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Print First 4 Characters</h2>
+
+Enter String:
+<input type="text" id="text">
+
+<button onclick="showText()">Show</button>
+
+<p id="demo"></p>
+
+<script>
+function showText(){
+
+    let str=document.getElementById("text").value;
+
+    document.getElementById("demo").innerHTML=
+    "Result : " + str.slice(0,4);
+
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>First Character</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>First Character</h2>
+
+Enter String:
+<input type="text" id="text">
+
+<button onclick="firstChar()">Show</button>
+
+<p id="demo"></p>
+
+<script>
+function firstChar(){
+
+    let str=document.getElementById("text").value;
+
+    document.getElementById("demo").innerHTML=
+    "First Character = "+str[0];
+
+}
+</script>
+
+</body>
+</html>

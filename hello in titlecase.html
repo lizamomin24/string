@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Title Case</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Convert to Title Case</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="titleCase()">Convert</button>
+
+<p id="demo"></p>
+
+<script>
+function titleCase(){
+
+    let str = document.getElementById("text").value.toLowerCase();
+
+    let words = str.split(" ");
+
+    for(let i=0; i<words.length; i++){
+        words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1);
+    }
+
+    document.getElementById("demo").innerHTML =
+    "Title Case : " + words.join(" ");
+}
+</script>
+
+</body>
+</html>

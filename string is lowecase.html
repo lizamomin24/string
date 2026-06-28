@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lowercase Check</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Check Lowercase</h2>
+
+Enter Text:
+<input type="text" id="text">
+
+<button onclick="checkLower()">Check</button>
+
+<p id="demo"></p>
+
+<script>
+function checkLower(){
+
+    let str = document.getElementById("text").value;
+
+    let result = str === str.toLowerCase();
+
+    document.getElementById("demo").innerHTML =
+    result ? "All lowercase ✔" : "Not lowercase ✖";
+
+}
+</script>
+
+</body>
+</html>
